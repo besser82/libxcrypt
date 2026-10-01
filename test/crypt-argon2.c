@@ -1,4 +1,4 @@
-/* Copyright (C) 2022 Mattias Andrée <maandree@kth.se>
+/* Copyright (C) 2022 Mattias Andrée <m@maandree.se>
  *
  * Redistribution and use in source and binary forms, with or without
  * modification, are permitted.
