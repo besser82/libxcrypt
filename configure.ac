@@ -176,6 +176,10 @@ AC_CACHE_CHECK([how to make linking fail when undefined symbols remain],
 UNDEF_FLAG=
 if test "x$ac_cv_ld_no_undefined" != xunknown; then
   UNDEF_FLAG="$ac_cv_ld_no_undefined"
+  # OpenBSD needs explicit libc linkage with -z defs.  Libtool drops -lc.
+  case "$host_os:$enable_shared" in
+    openbsd*:yes) UNDEF_FLAG="$UNDEF_FLAG -Wl,-lc" ;;
+  esac
 fi
 AC_SUBST([UNDEF_FLAG])
 
